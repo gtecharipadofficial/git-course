@@ -1,1 +1,2 @@
 Contains help info
+Added more help info
